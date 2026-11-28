@@ -2225,7 +2225,7 @@ wait_for: '#main-content'
 navigate: https://housingbayarea.mtc.ca.gov/listing/4cb0110c-d1f7-42e2-bb59-d8ffaa9ab635/fair_oaks_plaza_690_south_fair_oaks_avenue_sunnyvale_ca
 wait_for: '#main-content'
 ---
-navigate: https://housingbayarea.mtc.ca.gov/listing/84bf70f5-a139-4480-9a7e-20c7989cfadc/foxdale_village_apartments_1250_foxdale_loop_san_jose_ca
+navigate: https://housingbayarea.mtc.ca.gov/listing/66edab3d-0304-42cc-a9b0-6b2f7a3e6491/foxdale_village_apartments_1250_foxdale_loop_san_jose_ca
 wait_for: '#main-content'
 ---
 navigate: https://housingbayarea.mtc.ca.gov/listing/fad0b129-9c42-4641-b2a9-708f72e93ddf/garland_plaza_662_garland_avenue_sunnyvale_ca
@@ -2285,7 +2285,7 @@ wait_for: '#main-content'
 navigate: https://housingbayarea.mtc.ca.gov/listing/dcb29c1b-fd0c-4358-98ed-3e7a7e545acf/moulton_plaza_1601_tenaka_place_sunnyvale_ca
 wait_for: '#main-content'
 ---
-navigate: https://housingbayarea.mtc.ca.gov/listing/b4202f70-9d71-471c-a294-3653e157bbcb/nanda_on_the_alameda_2685_the_alameda_santa_clara_ca
+navigate: https://housingbayarea.mtc.ca.gov/listing/3826d8b3-c66a-47b3-b30d-e27a3a9feaf5/nanda_on_the_alameda_2685_the_alameda_santa_clara_ca
 wait_for: '#main-content'
 ---
 navigate: https://housingbayarea.mtc.ca.gov/listing/d21fdfb0-cf55-4bd7-b4ad-f573db61611f/oak_tree_village_apartments_100_branham_lane_east_san_jose_ca
@@ -2297,7 +2297,7 @@ wait_for: '#main-content'
 navigate: https://housingbayarea.mtc.ca.gov/listing/127e7896-1058-4156-93a2-b6c98073ee57/orchard_gardens_apartments_245_west_wendell_drive_sunnyvale_ca
 wait_for: '#main-content'
 ---
-navigate: https://housingbayarea.mtc.ca.gov/listing/5a737f6a-0b1b-4f4e-b716-e39da91f571c/orchard_glen_apartments_3975_seven_trees_blvd_san_jose_ca
+navigate: https://housingbayarea.mtc.ca.gov/listing/4955ca57-9e7a-4a5b-9267-13bcf49096cd/orchard_glen_apartments_3975_seven_trees_blvd_san_jose_ca
 wait_for: '#main-content'
 ---
 navigate: https://housingbayarea.mtc.ca.gov/listing/600bb54a-6b0f-4ee3-98f0-c38ca000e36a/orlo_1200_rickabaugh_way_santa_clara_ca
@@ -2408,7 +2408,7 @@ wait_for: '#main-content'
 navigate: https://housingbayarea.mtc.ca.gov/listing/dd541860-957e-470d-a347-37687a323b37/monte_alban_apartments_1324_santee_dr_san_jose_ca
 wait_for: '#main-content'
 ---
-navigate: https://housingbayarea.mtc.ca.gov/listing/3e3f5a7f-dbde-4177-bad5-de6b9a16bb87/meridian_family_apartments_969_meridian_ave_san_jose_ca
+navigate: https://housingbayarea.mtc.ca.gov/listing/9b9671cc-422a-4e12-9def-b7fa101ab771/meridian_family_apartments_969_meridian_ave_san_jose_ca
 wait_for: '#main-content'
 ---
 navigate: https://housingbayarea.mtc.ca.gov/listing/26f67a8e-39ee-44a5-8e07-1992bc359b4e/quetzal_gardens_7_n_king_rd_san_jos_ca
