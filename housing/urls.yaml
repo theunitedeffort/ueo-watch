@@ -2411,9 +2411,6 @@ wait_for: '#main-content'
 navigate: https://housingbayarea.mtc.ca.gov/listing/9b9671cc-422a-4e12-9def-b7fa101ab771/meridian_family_apartments_969_meridian_ave_san_jose_ca
 wait_for: '#main-content'
 ---
-navigate: https://housingbayarea.mtc.ca.gov/listing/26f67a8e-39ee-44a5-8e07-1992bc359b4e/quetzal_gardens_7_n_king_rd_san_jos_ca
-wait_for: '#main-content'
----
 user_visible_url: https://housingbayarea.mtc.ca.gov/listings?jurisdictions=5d6957b4-7e02-44b4-9a2f-a598ed782f39
 url: https://housingbayarea.mtc.ca.gov/api/adapter/listings/list
 headers:
