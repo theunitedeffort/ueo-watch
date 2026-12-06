@@ -2212,9 +2212,6 @@ wait_for: '#main-content'
 navigate: https://housingbayarea.mtc.ca.gov/listing/228f7f3a-d510-45cc-a400-62e179524eb5/crescent_terrace_130_crescent_avenue_sunnyvale_ca
 wait_for: '#main-content'
 ---
-navigate: https://housingbayarea.mtc.ca.gov/listing/877ff016-04bf-42ac-95e2-edc23a32373a/curtner_studios_701_curtner_avenue_san_jose_ca
-wait_for: '#main-content'
----
 navigate: https://housingbayarea.mtc.ca.gov/listing/d07cb1d7-f27c-471d-a17e-fcabc07b1ff6/de_rose_gardens_1401_de_rose_way_san_jose_ca
 wait_for: '#main-content'
 ---
