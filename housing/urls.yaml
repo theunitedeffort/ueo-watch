@@ -269,9 +269,9 @@ kind: cloudscraper
 url: https://www.borregascourtliving.com
 ---
 kind: cloudscraper
-url: https://www.borregascourtliving.com/floorplans
+url: https://www.borregascourtliving.com/floor-plans
 ---
-user_visible_url: https://www.borregascourtliving.com/floorplans#knock
+user_visible_url: https://www.borregascourtliving.com/floor-plans#knock
 url: https://doorway-api.knockrentals.com/v1/property/2014260/units
 filter:
   - knock_units
@@ -1930,7 +1930,12 @@ kind: cloudscraper
 url: https://www.villasoleraapts.com/
 ---
 kind: cloudscraper
-url: https://www.villasoleraapts.com/floorplans
+url: https://www.villasoleraapts.com/floor-plans-propsync
+---
+user_visible_url: https://www.villasoleraapts.com/floor-plans-propsync#knock
+url: https://doorway-api.knockrentals.com/v1/property/2030961/units
+filter:
+  - knock_units
 ---
 kind: rpservice
 user_visible_url: https://www.villatorinoapts.com/apartments/ca/san-jose/floor-plans
