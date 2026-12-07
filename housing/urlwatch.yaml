@@ -617,6 +617,7 @@ report:
       - id: 70121:118f97c5-dec8-4865-b802-b63a76a8983b   # Finbarr
       - id: 712020:85b5e074-0fe2-44bc-9439-764894222c4d  # Marine
       - id: 712020:c06385c5-5924-49ab-91ae-a4a832b69d23  # JF
+      - id: 712020:10e7e48e-b03d-42f5-ab58-ccb3e4f26a2c  # DR
     reviewers:
       - id: 712020:8ad994d4-719d-45fb-b332-ac14adae6a33  # Trevor
       - id: 712020:85b5e074-0fe2-44bc-9439-764894222c4d  # Marine
