@@ -2407,7 +2407,7 @@ wait_for: '#main-content'
 navigate: https://housingbayarea.mtc.ca.gov/listing/dd541860-957e-470d-a347-37687a323b37/monte_alban_apartments_1324_santee_dr_san_jose_ca
 wait_for: '#main-content'
 ---
-navigate: https://housingbayarea.mtc.ca.gov/listing/9b9671cc-422a-4e12-9def-b7fa101ab771/meridian_family_apartments_969_meridian_ave_san_jose_ca
+navigate: https://housingbayarea.mtc.ca.gov/listing/9c21b917-5bc8-4507-a42f-84c261b32fa7/meridian_family_apartments_969_meridian_ave_san_jose_ca
 wait_for: '#main-content'
 ---
 user_visible_url: https://housingbayarea.mtc.ca.gov/listings?jurisdictions=5d6957b4-7e02-44b4-9a2f-a598ed782f39
