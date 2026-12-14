@@ -321,6 +321,12 @@ job_defaults:
             .post-pagination
       - selective:
           select_pattern:
+            - '.*greystar\.com/properties/'
+          filter: xpath
+          path: '//body'
+          exclude: "//section[contains(., 'Similar communities')]"
+      - selective:
+          select_pattern:
             - '.*300railway\.com/'
             - '.*481mathilda\.com/'
             - '.*6teneast\.com/'
