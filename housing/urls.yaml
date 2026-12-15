@@ -2308,9 +2308,6 @@ wait_for: '#main-content'
 navigate: https://housingbayarea.mtc.ca.gov/listing/9873208e-b2ad-479b-aadd-0dfe07590045/page_street_studios_333_page_street_san_jose_ca
 wait_for: '#main-content'
 ---
-navigate: https://housingbayarea.mtc.ca.gov/listing/08a6ddfb-1e66-41b9-b881-35ac2b76a594/palm_court_senior_apartments_1200_lick_ave_san_jose_ca
-wait_for: '#main-content'
----
 navigate: https://housingbayarea.mtc.ca.gov/listing/c9d6511e-1f56-4378-a895-a303eab0aaa3/palo_alto_gardens_650_san_antonio_road_palo_alto_ca
 wait_for: '#main-content'
 ---
