@@ -318,7 +318,8 @@ job_defaults:
             div.wrapper.flex-grid.align-center.cta-wrapper.pt160.pb130.mpt100.mpb80 div[data-aos="fade-in"],
             .similar_models_section,
             .toolbar-language,
-            .post-pagination
+            .post-pagination,
+            section[aria-labelledby="nearby-heading"]
       - selective:
           select_pattern:
             - '.*greystar\.com/properties/'
