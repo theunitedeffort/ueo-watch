@@ -146,10 +146,12 @@ compared_versions: 2
 # LIHEAP
 ---
 url: https://www.csd.ca.gov/Pages/LIHEAP-Income-Eligibility.aspx
+ssl_no_verify: true
 ---
 navigate: https://www.csd.ca.gov/Pages/Services.aspx?SCU=Santa%20Clara%20County&PT=CM
 ---
 url: https://www.csd.ca.gov/Pages/Assistance-PayingMyEnergyBills.aspx
+ssl_no_verify: true
 ---
 
 # No-Fee ID
