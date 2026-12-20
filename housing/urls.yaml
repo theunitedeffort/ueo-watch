@@ -1265,8 +1265,6 @@ url: https://www.liveatalmaden1930apts.com/
 kind: cloudscraper
 url: https://www.liveatalmaden1930apts.com/floorplans
 ---
-url: https://www.liveatberryessa.com/home
----
 kind: cloudscraper
 url: https://www.liveatcherrycreekapts.com/
 ---
@@ -1826,9 +1824,11 @@ url: https://terracinamorganhill.usamfm.com/applynow
 kind: cloudscraper
 url: https://terracinamorganhill.usamfm.com/floorplans
 ---
+kind: cloudscraper
 url: https://thecanneryapts.com/
 ---
-url: https://thecanneryapts.com/floor-plans/
+kind: cloudscraper
+url: https://www.thecanneryapts.com/floorplans
 ---
 kind: cloudscraper
 url: https://www.thelodgeatmorganhillapartments.com/
@@ -1884,8 +1884,6 @@ url: https://www.trestles-apts.com/ca/san-jose/floorplans
 ---
 kind: cloudscraper
 url: https://www.trestles-apts.com/incomerestrictions
----
-url: https://triumphresidential.com/low-income-apartments-san-jose-2/
 ---
 kind: cloudscraper
 url: https://www.turnleaf-apts.com
