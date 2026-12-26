@@ -903,6 +903,7 @@ url: https://www.jamboreehousing.com/blogs/affordable-housing-resident/the-heart
 ---
 url: https://www.jamboreehousing.com/pages/affordable-housing-in-california-residents
 ---
+kind: cloudscraper
 url: https://www.jmkinvestments.com/multifamily.html
 ---
 kind: cloudscraper
@@ -1951,6 +1952,7 @@ url: https://www.vintagetowerbrighthaven.com/floorplans
 kind: cloudscraper
 url: https://vintagetowerbrighthaven.securecafe.com/onlineleasing/vintage-tower/availableunits.aspx
 ---
+kind: cloudscraper
 url: https://vitalia-bascom-apts.rentcafewebsite.com/
 ---
 kind: cloudscraper
@@ -2417,11 +2419,11 @@ filter:
   - doorway
   - if_empty: error
 ---
-user_visible_url: https://www.spokehs.com/listings
-url: https://prod-api-spokehs.herokuapp.com/master/api/listings
-filter:
-  - spokehs
-
+url: https://www.spokehs.com/listings
+---
+navigate: https://www.spokehs.com/openings/losaltos/6b1ffab3b96d1d81e0736cc8
+wait_for: "main > section"
+---
 
 # Market rate apartment websites
 # Remember to also update the regex pattern in urlwatch.yaml for market-rate URLs.
