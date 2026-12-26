@@ -2270,7 +2270,7 @@ wait_for: '#main-content'
 navigate: https://housingbayarea.mtc.ca.gov/listing/5ba5152b-7f8b-4b4a-8503-ff5cfabc6edd/met_north_2122_monterey_road_san_jose_ca
 wait_for: '#main-content'
 ---
-navigate: https://housingbayarea.mtc.ca.gov/listing/25edb14f-31a4-4f5e-b0dd-696ac64fc95b/mi_la_los_altos_330_distel_circle_los_altos_ca
+navigate: https://housingbayarea.mtc.ca.gov/listing/e2eaaadd-e761-465b-8bcf-54c1cbbfb66f/mi_la_los_altos_330_distel_circle_los_altos_ca
 wait_for: '#main-content'
 ---
 navigate: https://housingbayarea.mtc.ca.gov/listing/9c452978-2fd6-44c5-a6e5-04634cb331c6/monroe_commons_2330_monroe_st_santa_clara_ca
@@ -2405,7 +2405,7 @@ wait_for: '#main-content'
 navigate: https://housingbayarea.mtc.ca.gov/listing/9c21b917-5bc8-4507-a42f-84c261b32fa7/meridian_family_apartments_969_meridian_ave_san_jose_ca
 wait_for: '#main-content'
 ---
-navigate: https://housingbayarea.mtc.ca.gov/listing/7d5d8b26-426e-4dcf-b51c-d2a7aa8ff2f1/palm_court_senior_apartments_1200_lick_ave_san_jose_ca
+navigate: https://housingbayarea.mtc.ca.gov/listing/21d47d58-7c7a-467a-8071-aad799a4472b/palm_court_senior_apartments_1200_lick_ave_san_jose_ca
 wait_for: '#main-content'
 ---
 user_visible_url: https://housingbayarea.mtc.ca.gov/listings?jurisdictions=5d6957b4-7e02-44b4-9a2f-a598ed782f39
