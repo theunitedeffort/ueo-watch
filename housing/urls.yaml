@@ -2362,7 +2362,7 @@ wait_for: '#main-content'
 navigate: https://housingbayarea.mtc.ca.gov/listing/cd5f239d-5896-47f3-963d-5dab6245856f/summer_breeze_200_lewis_road_san_jose_ca
 wait_for: '#main-content'
 ---
-navigate: https://housingbayarea.mtc.ca.gov/listing/1969875c-7198-4abb-9182-e97e5dac2d71/sunset_square_2080_alum_rock_ave_san_jose_ca
+navigate: https://housingbayarea.mtc.ca.gov/listing/acc7e91a-ad62-44b6-9c39-e937d56654cc/sunset_square_2080_alum_rock_ave_san_jose_ca
 wait_for: '#main-content'
 ---
 navigate: https://housingbayarea.mtc.ca.gov/listing/f5face33-2579-42cb-849f-05b799d1caed/the_acacia_in_palo_alto_educator_housing_waitlist_231_grant_avenue_palo_alto_ca
