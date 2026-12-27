@@ -2167,7 +2167,7 @@ wait_for: '#main-content'
 navigate: https://housingbayarea.mtc.ca.gov/listing/02efac80-88bd-4d92-ab2b-2a1e14a6c99e/alba_350_chastain_pl_santa_clara_ca
 wait_for: '#main-content'
 ---
-navigate: https://housingbayarea.mtc.ca.gov/listing/17124f39-d5b6-411c-88e6-cf0bcdce2ee4/alexander_station_200_east_10_th_street_gilroy_ca
+navigate: https://housingbayarea.mtc.ca.gov/listing/62129f46-a143-4294-8818-ee60daa00fa3/alexander_station_200_east_10_th_street_gilroy_ca
 wait_for: '#main-content'
 ---
 navigate: https://housingbayarea.mtc.ca.gov/listing/8be52ad2-8e97-43ad-9fc7-3a3410381afe/alvin_s_corner_at_penny_lane_651_w_hamilton_avenue_campbell_ca
@@ -2239,7 +2239,7 @@ wait_for: '#main-content'
 navigate: https://housingbayarea.mtc.ca.gov/listing/2d647f84-2056-4501-a3d2-6059279ca45c/guadalupe_apartments_76_duane_street_san_jose_ca
 wait_for: '#main-content'
 ---
-navigate: https://housingbayarea.mtc.ca.gov/listing/e1b0c620-b5a3-4481-b741-a85eeb53ef79/harvest_park_31_cohansey_avenue_gilroy_ca
+navigate: https://housingbayarea.mtc.ca.gov/listing/de5d4ead-680a-4240-93de-7da1b31cf0e5/harvest_park_31_cohansey_avenue_gilroy_ca
 wait_for: '#main-content'
 ---
 navigate: https://housingbayarea.mtc.ca.gov/listing/81bc0d99-5bd2-4dd7-8211-ef5f61cc784a/homestead_park_1601_tenaka_place_sunnyvale_ca
