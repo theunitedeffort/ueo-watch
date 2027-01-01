@@ -2182,9 +2182,6 @@ wait_for: '#main-content'
 navigate: https://housingbayarea.mtc.ca.gov/listing/fd4b19d6-42a6-4fa4-90f5-3c4cf987185e/aster_park_1059_reed_avenue_sunnyvale_ca
 wait_for: '#main-content'
 ---
-navigate: https://housingbayarea.mtc.ca.gov/listing/39de84ca-5965-4466-87a3-7e5124caea22/bellarmino_place_253_race_st_san_jose_ca
-wait_for: '#main-content'
----
 navigate: https://housingbayarea.mtc.ca.gov/listing/5e090628-bfe2-4128-9d69-70e361f429ad/belovida_seniors_1820_main_street_santa_clara_ca
 wait_for: '#main-content'
 ---
